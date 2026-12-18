@@ -1,0 +1,4 @@
+This build kit fetches and builds AngelAuraMC/Amethyst-Android at build time.
+Amethyst-Android is licensed under GNU LGPL v3. See its upstream repository for the full license,
+copyright notices, dependency licenses and source. This kit does not contain Amethyst source code.
+The app label patch changes app_name to BlockLauncher. No Minecraft game files are included.
